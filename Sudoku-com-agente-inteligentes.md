@@ -25,3 +25,5 @@ Duplas: Mikael Talvany Antonio Mazzei
 * DFS;
 
 5. Implemente um seletor de jogador no início de seu jogo, que permite escolher qual dos agentes jogará a partida a começar.
+
+** Gravar um video de até 3 minutos, apresentando o seu projeto, mostrando o sistema funcionando, e mostrando as principais funções do código-fonte.
