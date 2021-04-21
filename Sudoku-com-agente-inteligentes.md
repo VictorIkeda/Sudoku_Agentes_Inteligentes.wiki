@@ -1,7 +1,8 @@
 ### Projeto 01 de Agentes Inteligentes
 ## Projeto construído na linguagem Python🐍
-Duplas: Mikael Talvany Antonio Mazzei
-        Victor Ikeda
+Duplas: 
+Mikael Talvany Antonio Mazzei
+Victor Ikeda
 
 1. Com base nos elementos de jogo (peças, jogador, inimigos, paredes, alvos, destrutíveis, etc):
 * Crie uma linguagem para representação de quaisquer estados válidos para seu jogo.
