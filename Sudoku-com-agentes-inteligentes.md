@@ -6,7 +6,7 @@ Alunos:
 Mikael Talvany Antonio Mazzei  
 Victor Ikeda
 
-## Definição da Linguagem dos Estados válidos do jogo
+### Definição da Linguagem dos Estados válidos do jogo
 
 tabuleiro = {posição(x,y,valor)}
 
@@ -48,3 +48,21 @@ Os asteriscos indicam as diferenças entre o estado inicial e o intermediário.
 
 ![](https://media.discordapp.net/attachments/747594814328930394/837229524198228018/unknown.png)
 
+## Subconjunto de Espaço de Estados:
+
+### Linguagem para Representação de Ações:
+
+preencher - A única e principal ação do jogo, que se trata de preencher uma coordenada(x,y) com um valor de 1 a 9.  Caso todas as coordenadas sejam preenchidas e estejam com o valor correto, o programa é finalizado.
+
+preencher(x,y,valor), onde:  
+x -> equivale à linha, indo de 0 a 8.  
+y -> equivale à coluna, indo de 0 a 8.  
+valor -> o valor que ocupará aquela coordenada, indo de 1 a 9.  
+
+## Grafo representando espaço de estados:
+
+![](https://media.discordapp.net/attachments/747594814328930394/837230459334557766/grafo1.png?width=746&height=521)
+
+## Grafo representando espaço de estados a partir de um objetivo:
+
+![](https://media.discordapp.net/attachments/747594814328930394/837230760795832370/grafo2.png?width=696&height=520)
