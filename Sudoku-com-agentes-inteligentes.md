@@ -38,3 +38,13 @@ Os asteriscos indicam as diferenças entre o estado inicial e o intermediário.
 
 ### Estado Inicial:
 
+![](https://media.discordapp.net/attachments/747594814328930394/837229117606854696/unknown.png)
+
+### Estado Intermediário: 
+
+![](https://media.discordapp.net/attachments/747594814328930394/837229330047303690/unknown.png)
+
+### Estado Objetivo:
+
+![](https://media.discordapp.net/attachments/747594814328930394/837229524198228018/unknown.png)
+
