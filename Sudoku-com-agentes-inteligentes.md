@@ -66,3 +66,5 @@ valor -> o valor que ocupará aquela coordenada, indo de 1 a 9.
 ## Grafo representando espaço de estados a partir de um objetivo:
 
 ![](https://media.discordapp.net/attachments/747594814328930394/837230760795832370/grafo2.png?width=696&height=520)
+
+Nota: Utilizar o GitHub em modo claro para ver os grafos corretamente.
